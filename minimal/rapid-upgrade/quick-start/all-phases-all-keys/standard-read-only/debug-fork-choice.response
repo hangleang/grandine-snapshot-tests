@@ -1,105 +1,25 @@
 HTTP/1.0 200 OK
 content-type: application/json
-content-length: 8862
+content-length: 6058
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
   "justified_checkpoint": {
+    "epoch": "7",
+    "root": "0xe3fc5031b26133f86b05270b8c08fa6075be851824ad77bc565cdff42acf92df"
+  },
+  "finalized_checkpoint": {
     "epoch": "6",
     "root": "0xdb6cfd97bc45e00aa01d13952f786248aa9766de3d58933e4d5c2e62f672adfa"
   },
-  "finalized_checkpoint": {
-    "epoch": "5",
-    "root": "0x3467d090bba769bf6077c95ab409b4fcecf9c19b77157099ab16134bffe34d2b"
-  },
   "fork_choice_nodes": [
-    {
-      "slot": "41",
-      "block_root": "0xdb47a7ed5dbafb08e939438e8a08e32e5e3d4de6d084e6e37a981f92fcdd3106",
-      "parent_root": "0x3467d090bba769bf6077c95ab409b4fcecf9c19b77157099ab16134bffe34d2b",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "2048000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "42",
-      "block_root": "0x3a55516f519e2357fab2528b5425241cbd89f44d2c0276df241e09719a7cbf2b",
-      "parent_root": "0xdb47a7ed5dbafb08e939438e8a08e32e5e3d4de6d084e6e37a981f92fcdd3106",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "2016000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "43",
-      "block_root": "0x5c4dcf5e1e1c0bf046c6e2eafbcccdcaf0b06ae890a57e4e1491d729da320eed",
-      "parent_root": "0x3a55516f519e2357fab2528b5425241cbd89f44d2c0276df241e09719a7cbf2b",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "1920000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "44",
-      "block_root": "0x9e3be016f34ed694c97d64b2bd8ad60b98763ac97f7080ef20c8bee2099838cc",
-      "parent_root": "0x5c4dcf5e1e1c0bf046c6e2eafbcccdcaf0b06ae890a57e4e1491d729da320eed",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "1888000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "45",
-      "block_root": "0x27a30faa386873b0116fa78d85d910ea3478fdb074972316f2a944646be09580",
-      "parent_root": "0x9e3be016f34ed694c97d64b2bd8ad60b98763ac97f7080ef20c8bee2099838cc",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "1824000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "46",
-      "block_root": "0x012942c807fe0b9ffd275e2d9e0e9d5eea2c750c025288f3c4ea86145d928924",
-      "parent_root": "0x27a30faa386873b0116fa78d85d910ea3478fdb074972316f2a944646be09580",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "1824000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "47",
-      "block_root": "0x65164943ac5173110b5e09dc0c8412db443008cc7fe64d75d5a6956453540234",
-      "parent_root": "0x012942c807fe0b9ffd275e2d9e0e9d5eea2c750c025288f3c4ea86145d928924",
-      "justified_epoch": "4",
-      "finalized_epoch": "3",
-      "weight": "1792000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "slot": "48",
-      "block_root": "0xdb6cfd97bc45e00aa01d13952f786248aa9766de3d58933e4d5c2e62f672adfa",
-      "parent_root": "0x65164943ac5173110b5e09dc0c8412db443008cc7fe64d75d5a6956453540234",
-      "justified_epoch": "5",
-      "finalized_epoch": "4",
-      "weight": "1792000000000",
-      "validity": "optimistic",
-      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
-    },
     {
       "slot": "49",
       "block_root": "0x3aca9005b8fa49456ecd6ae08e52b9d99470fb3924333972443d02b1871b4cda",
       "parent_root": "0xdb6cfd97bc45e00aa01d13952f786248aa9766de3d58933e4d5c2e62f672adfa",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "1536000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -109,7 +29,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x3aca9005b8fa49456ecd6ae08e52b9d99470fb3924333972443d02b1871b4cda",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "1280000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -119,7 +39,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x7ce904db1108ecba4f885218784608aaf7a4a91cad43e8b64f08b454e2f65bb5",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "1024000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -129,7 +49,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x7ed56b265c48464cf9bd4b7a3150ba83fff779e4107164fbe92c87c580be4915",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "768000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -139,7 +59,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x75efe5650d26ab896c3a18bca6a807ddb9a55d1fae0dae606b0017be6581bb39",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "512000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -149,7 +69,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x11855eb2e1285f941c4b710cf47dc15895086dcd00d06a9037c4e7efe8a32010",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "256000000000",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -159,96 +79,96 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
       "parent_root": "0x04827fbf75160b1b1128ac7b0be015230926de3cfe65a63175cb3218f6739b5d",
       "justified_epoch": "5",
       "finalized_epoch": "4",
-      "weight": "0",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
     {
       "slot": "56",
-      "block_root": "0x3b93e1ed11d665279cb7b6f98d977a704cbc6f4ae0bcf556e935a2f846e78ba3",
+      "block_root": "0xe3fc5031b26133f86b05270b8c08fa6075be851824ad77bc565cdff42acf92df",
       "parent_root": "0x886cacddd90361fd1e1aae27a735bdc0ea38aed6ca6716d8211f24aa9c372785",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "2048000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000038"
     },
     {
       "slot": "57",
-      "block_root": "0x0eda27d346723cc135d8c19708e4f61687165ac43cc186d97d0fda587fa5ca81",
-      "parent_root": "0x3b93e1ed11d665279cb7b6f98d977a704cbc6f4ae0bcf556e935a2f846e78ba3",
+      "block_root": "0xd7d4545e875347b4e7a242a2923d2e996fa62e45917741d3e107aa0c2cf78432",
+      "parent_root": "0xe3fc5031b26133f86b05270b8c08fa6075be851824ad77bc565cdff42acf92df",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "1792000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000039"
     },
     {
       "slot": "58",
-      "block_root": "0xa8b1c80c3f1283a9c20331fb89f68060a52851ab387f829dc59b2b5124ee0875",
-      "parent_root": "0x0eda27d346723cc135d8c19708e4f61687165ac43cc186d97d0fda587fa5ca81",
+      "block_root": "0xbe9782f337e0a1a26527e107cf8bb2cbf06ab3b7f0325d5df466abb5a38fbe68",
+      "parent_root": "0xd7d4545e875347b4e7a242a2923d2e996fa62e45917741d3e107aa0c2cf78432",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "1536000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003a"
     },
     {
       "slot": "59",
-      "block_root": "0x9d847f1b33544c7e930ee8858dc58ab49bd6a57f36e86cb0e4a4a29981d09bdf",
-      "parent_root": "0xa8b1c80c3f1283a9c20331fb89f68060a52851ab387f829dc59b2b5124ee0875",
+      "block_root": "0xbc2317748fb23507d86b27eeecd1625cedffba2a99c360bbc2b5903aa81c78f6",
+      "parent_root": "0xbe9782f337e0a1a26527e107cf8bb2cbf06ab3b7f0325d5df466abb5a38fbe68",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "1280000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003b"
     },
     {
       "slot": "60",
-      "block_root": "0x85ec86d2da60b7b823572c16b8d1cb42a527ce0e9dae0c463878a7709b9ecc0b",
-      "parent_root": "0x9d847f1b33544c7e930ee8858dc58ab49bd6a57f36e86cb0e4a4a29981d09bdf",
+      "block_root": "0x1a072e7c512d2e818a89b1b5dc89d5fb87aa5e5e8740513a3403d7d6fbad4611",
+      "parent_root": "0xbc2317748fb23507d86b27eeecd1625cedffba2a99c360bbc2b5903aa81c78f6",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "1024000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003c"
     },
     {
       "slot": "61",
-      "block_root": "0x86224d37afe940cc2a2636f440bb4f9e80f1adb17935e96f32aa0a52af2b1dd0",
-      "parent_root": "0x85ec86d2da60b7b823572c16b8d1cb42a527ce0e9dae0c463878a7709b9ecc0b",
+      "block_root": "0x1c1bfa2994acd20035c05b58100e1bbd300e1eb16c995e08a9aff6a48ad180ac",
+      "parent_root": "0x1a072e7c512d2e818a89b1b5dc89d5fb87aa5e5e8740513a3403d7d6fbad4611",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "768000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003d"
     },
     {
       "slot": "62",
-      "block_root": "0xd8fe7c5d718fd0399460e45bf28c2c69ff07d74a63bb0e4e9c50f6bea2e7a3df",
-      "parent_root": "0x86224d37afe940cc2a2636f440bb4f9e80f1adb17935e96f32aa0a52af2b1dd0",
+      "block_root": "0x0850acd9a7ca790f8603f1c5c60647eb1e36b42183b888c5e6afce2821192b83",
+      "parent_root": "0x1c1bfa2994acd20035c05b58100e1bbd300e1eb16c995e08a9aff6a48ad180ac",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "512000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003e"
     },
     {
       "slot": "63",
-      "block_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-      "parent_root": "0xd8fe7c5d718fd0399460e45bf28c2c69ff07d74a63bb0e4e9c50f6bea2e7a3df",
+      "block_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+      "parent_root": "0x0850acd9a7ca790f8603f1c5c60647eb1e36b42183b888c5e6afce2821192b83",
       "justified_epoch": "6",
       "finalized_epoch": "5",
-      "weight": "0",
+      "weight": "256000000000",
       "validity": "optimistic",
       "execution_block_hash": "0x000000000000000000000000000000000000000000000000000000000000003f"
     },
     {
       "slot": "64",
-      "block_root": "0x4b9d2b292dcdc57acaf384408fae3f488da6b54ccecb3de4764a625e520b1113",
-      "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-      "justified_epoch": "6",
-      "finalized_epoch": "5",
+      "block_root": "0x4c32e190ef8e0b6d78e4b38b770c9de14f6c23d173b07b98aa64e96c5bbd6936",
+      "parent_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+      "justified_epoch": "7",
+      "finalized_epoch": "6",
       "weight": "0",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000040"

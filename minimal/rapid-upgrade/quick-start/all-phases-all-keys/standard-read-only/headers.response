@@ -6,17 +6,17 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
 {
   "data": [
     {
-      "root": "0x4b9d2b292dcdc57acaf384408fae3f488da6b54ccecb3de4764a625e520b1113",
+      "root": "0x4c32e190ef8e0b6d78e4b38b770c9de14f6c23d173b07b98aa64e96c5bbd6936",
       "canonical": true,
       "header": {
         "message": {
           "slot": "64",
           "proposer_index": "54",
-          "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-          "state_root": "0x89b81b0b3a5bfda05bc91a1793f83dd16351986d516ce25faf7c663f5f241068",
-          "body_root": "0xe3371686b43e964a1e2064b2957d51f2d1a92688d7ab42d6c049fbf9bbfcdffa"
+          "parent_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+          "state_root": "0x239bbad315f7749966f6fb38cc0e990d2d51471fde306066b728c7a69d57d3c3",
+          "body_root": "0xc6014e65097faac08a807ea58b42dc0cb1ef7ecc6664ac93bdb40a60b947e626"
         },
-        "signature": "0xb97e3f609856862b2842cc3941efcc05bc4a3c6f9f60c5fdb8d0439a3397470622d500404c24e15b4dc1dfe981846900058b9101d4504a6d77ac60055558fcc2d87b3ec07571325c7f1e49da6e76fc64eab963505bf8cb8d8d676091ff9ef72b"
+        "signature": "0x836c431eb331ffc9f3b5796429ec93d254606b79db62c625097d935a8433e72ac38bbddb0190a1958138d01ea9d2f29607c14fab5d6ba8d7ccf44b7fa11d16c6aab5dabc68adad56a2d83acf45f39834ac0008a18a696d6b79a442ce3e02ea09"
       }
     }
   ],

@@ -1,7 +1,7 @@
 HTTP/1.0 200 OK
 content-type: application/json
 eth-consensus-version: gloas
-content-length: 2436
+content-length: 3018
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
@@ -9,8 +9,8 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
     "message": {
       "slot": "64",
       "proposer_index": "54",
-      "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-      "state_root": "0x89b81b0b3a5bfda05bc91a1793f83dd16351986d516ce25faf7c663f5f241068",
+      "parent_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+      "state_root": "0x239bbad315f7749966f6fb38cc0e990d2d51471fde306066b728c7a69d57d3c3",
       "body": {
         "randao_reveal": "0xb5c6b4b7d05f9e8ae27acfbe654a34af05bb1395c59fb54bee6b7bc18b5889c3ab9ebac12e6eebdfb9fe80e5355dad6c0c1b852177bfad2665087fcc7ef8dd02b58c6c2748d39d79eeddac810401bcb63e9a45cfbcb04832b154eb93d208db85",
         "eth1_data": {
@@ -21,18 +21,37 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
         "graffiti": "0x0000000000000000000000000000000000000000000000000000000000000000",
         "proposer_slashings": [],
         "attester_slashings": [],
-        "attestations": [],
+        "attestations": [
+          {
+            "aggregation_bits": "0xff01",
+            "data": {
+              "slot": "63",
+              "index": "0",
+              "beacon_block_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+              "source": {
+                "epoch": "6",
+                "root": "0xdb6cfd97bc45e00aa01d13952f786248aa9766de3d58933e4d5c2e62f672adfa"
+              },
+              "target": {
+                "epoch": "7",
+                "root": "0xe3fc5031b26133f86b05270b8c08fa6075be851824ad77bc565cdff42acf92df"
+              }
+            },
+            "signature": "0x881571dd1206e6d3cba1a54ce479db29b6a0d7a224340860f2d995e139fd2190b4005707483e3f314d9e22b0f6b5d67306def09ec58aaf2371fba883438b464f10b0354154b6d362e44496c36e5501b6c08870d0f47a67c055fa8e2e28918fed",
+            "committee_bits": "0x03"
+          }
+        ],
         "deposits": [],
         "voluntary_exits": [],
         "sync_aggregate": {
           "sync_committee_bits": "0xffffffff",
-          "sync_committee_signature": "0x8452af90796681d0f1f9dfe504367fddd7d50898091db1d17a488d0887aae1c21994ccaf5b87620204c600b8554c127203b6d9d2c1c289b3998015dba4a18ac573efc41ef94b1a9b04caf6d49da8e8a205af812b67fa5ccc42f09b0e580ac659"
+          "sync_committee_signature": "0xb26dc1939a00d9a844dea54734d35843bd82e6a08f23049671ecaa8e130936f7b61a70f663270535cb0fbc44921ef3c4058fbf4ff2cf531bb141ceb2985e6a3f018fa86ab0eeb79781018c88ac48f11244c52db102ce51a602b602734dccfaf3"
         },
         "bls_to_execution_changes": [],
         "signed_execution_payload_bid": {
           "message": {
             "parent_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-            "parent_block_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
+            "parent_block_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
             "block_hash": "0x0000000000000000000000000000000000000000000000000000000000000040",
             "prev_randao": "0x4882aa25e92c75b9f7fc8c86f246ca24de49c43e987f48db9d9ca658cd0aff4f",
             "fee_recipient": "0x0000000000000000000000000000000000000000",
@@ -56,7 +75,7 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
         }
       }
     },
-    "signature": "0xb97e3f609856862b2842cc3941efcc05bc4a3c6f9f60c5fdb8d0439a3397470622d500404c24e15b4dc1dfe981846900058b9101d4504a6d77ac60055558fcc2d87b3ec07571325c7f1e49da6e76fc64eab963505bf8cb8d8d676091ff9ef72b"
+    "signature": "0x836c431eb331ffc9f3b5796429ec93d254606b79db62c625097d935a8433e72ac38bbddb0190a1958138d01ea9d2f29607c14fab5d6ba8d7ccf44b7fa11d16c6aab5dabc68adad56a2d83acf45f39834ac0008a18a696d6b79a442ce3e02ea09"
   },
   "version": "gloas",
   "execution_optimistic": true,

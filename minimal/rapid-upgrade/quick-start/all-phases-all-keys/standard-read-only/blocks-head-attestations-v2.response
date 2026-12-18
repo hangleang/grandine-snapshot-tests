@@ -1,11 +1,30 @@
 HTTP/1.0 200 OK
 content-type: application/json
 eth-consensus-version: gloas
-content-length: 75
+content-length: 657
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
-  "data": [],
+  "data": [
+    {
+      "aggregation_bits": "0xff01",
+      "data": {
+        "slot": "63",
+        "index": "0",
+        "beacon_block_root": "0x198a673916d2380b03048b9b1ca83f822a6d9ba398ff06a9cd552fec3f378576",
+        "source": {
+          "epoch": "6",
+          "root": "0xdb6cfd97bc45e00aa01d13952f786248aa9766de3d58933e4d5c2e62f672adfa"
+        },
+        "target": {
+          "epoch": "7",
+          "root": "0xe3fc5031b26133f86b05270b8c08fa6075be851824ad77bc565cdff42acf92df"
+        }
+      },
+      "signature": "0x881571dd1206e6d3cba1a54ce479db29b6a0d7a224340860f2d995e139fd2190b4005707483e3f314d9e22b0f6b5d67306def09ec58aaf2371fba883438b464f10b0354154b6d362e44496c36e5501b6c08870d0f47a67c055fa8e2e28918fed",
+      "committee_bits": "0x03"
+    }
+  ],
   "version": "gloas",
   "execution_optimistic": true,
   "finalized": false
