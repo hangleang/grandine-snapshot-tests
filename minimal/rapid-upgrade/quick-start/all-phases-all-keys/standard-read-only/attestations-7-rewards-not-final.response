@@ -1,9 +1,0 @@
-HTTP/1.0 404 Not Found
-content-type: application/json
-content-length: 83
-date: Thu, 01 Jan 1970 00:00:00 GMT
-
-{
-  "code": 404,
-  "message": "rewards for epoch 7 are not final until the end of epoch 8"
-}
