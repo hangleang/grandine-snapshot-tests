@@ -1,48 +1,42 @@
 HTTP/1.0 200 OK
 content-type: application/json
-eth-consensus-version: gloas
-content-length: 2436
+eth-consensus-version: heze
+content-length: 2281
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
   "data": {
     "message": {
-      "slot": "64",
-      "proposer_index": "54",
-      "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-      "state_root": "0x89b81b0b3a5bfda05bc91a1793f83dd16351986d516ce25faf7c663f5f241068",
+      "slot": "72",
+      "proposer_index": "6",
+      "parent_root": "0xa0433c428e31e7d264adf1f1ef523024a03e0e9167145ceb2120f57b67e59e2f",
+      "state_root": "0x3b720bee1c2d4e0d96dcfe46166d5625c9a5fc793c68b791b05f0e60f8f15278",
       "body": {
-        "randao_reveal": "0xb5c6b4b7d05f9e8ae27acfbe654a34af05bb1395c59fb54bee6b7bc18b5889c3ab9ebac12e6eebdfb9fe80e5355dad6c0c1b852177bfad2665087fcc7ef8dd02b58c6c2748d39d79eeddac810401bcb63e9a45cfbcb04832b154eb93d208db85",
-        "eth1_data": {
-          "deposit_root": "0x6141b76179b67d7849f34a22d0e529729fb274bbe81374c41623373b649cc63b",
-          "deposit_count": "64",
-          "block_hash": "0x4242424242424242424242424242424242424242424242424242424242424242"
-        },
+        "randao_reveal": "0x8885e60f708afa7927ab638414a5986ff7f61d9e796d06f0ea877186bf6b00cb9375a25c9d2216c91e009d356335f813199070e13e21e256e5ba29ce078c4e693531aeece8d84e814311ad44278ab37013b34bbc2af1c2d9834db82e4a2f9f7e",
         "graffiti": "0x0000000000000000000000000000000000000000000000000000000000000000",
         "proposer_slashings": [],
         "attester_slashings": [],
         "attestations": [],
-        "deposits": [],
         "voluntary_exits": [],
         "sync_aggregate": {
           "sync_committee_bits": "0xffffffff",
-          "sync_committee_signature": "0x8452af90796681d0f1f9dfe504367fddd7d50898091db1d17a488d0887aae1c21994ccaf5b87620204c600b8554c127203b6d9d2c1c289b3998015dba4a18ac573efc41ef94b1a9b04caf6d49da8e8a205af812b67fa5ccc42f09b0e580ac659"
+          "sync_committee_signature": "0xa600f8ba619b3953425d1005bd68a0a9a7fe2966a929af67f1f3c3f8d0412a36d3ce2c4f44ab24db9ffbb5a87b54cca0130df00d586b35e80125eca2971ede5ac6d04c2dcf10580ea1ab6af5f89e8b1e19d158d70babb4c46dd188b455479a50"
         },
         "bls_to_execution_changes": [],
         "signed_execution_payload_bid": {
           "message": {
             "parent_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-            "parent_block_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-            "block_hash": "0x0000000000000000000000000000000000000000000000000000000000000040",
-            "prev_randao": "0x4882aa25e92c75b9f7fc8c86f246ca24de49c43e987f48db9d9ca658cd0aff4f",
+            "parent_block_root": "0xa0433c428e31e7d264adf1f1ef523024a03e0e9167145ceb2120f57b67e59e2f",
+            "block_hash": "0x0000000000000000000000000000000000000000000000000000000000000048",
+            "prev_randao": "0xc1bdeda4ca5688434e6de75553ac359e6f5c15f406d12e1f3ac573d17b227eef",
             "fee_recipient": "0x0000000000000000000000000000000000000000",
             "gas_limit": "0",
             "builder_index": "18446744073709551615",
-            "slot": "64",
+            "slot": "72",
             "value": "0",
             "execution_payment": "0",
             "blob_kzg_commitments": [],
-            "execution_requests_root": "0x87b69a306c8e430d0857f7c4ac5e27cecffa1108d43c2e5df7388056fea7a423"
+            "execution_requests_root": "0x0b80410cfa53bcf5287d3c0fe0a5aed81982300c242b365a7bb2ee5af2a5c661"
           },
           "signature": "0xc00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         },
@@ -52,13 +46,15 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
           "withdrawals": [],
           "consolidations": [],
           "builder_deposits": [],
-          "builder_exits": []
+          "builder_exits": [],
+          "validator_pq_registrations": [],
+          "builder_pq_registrations": []
         }
       }
     },
-    "signature": "0xb97e3f609856862b2842cc3941efcc05bc4a3c6f9f60c5fdb8d0439a3397470622d500404c24e15b4dc1dfe981846900058b9101d4504a6d77ac60055558fcc2d87b3ec07571325c7f1e49da6e76fc64eab963505bf8cb8d8d676091ff9ef72b"
+    "signature": "0xab1167f06fd90bbc9b6bdf26f4ee7fc0e0380aea0c2509d6f61e97e9e98023b5f23193d6f3b3f6f29d7c578957deeee6180ce3f3ffafbeaf4767803f3b1375f2db2de0da38c000d14cbdf2c5c09c4509c7a7a8aa84c210b7f428a006cb0a9870"
   },
-  "version": "gloas",
+  "version": "heze",
   "execution_optimistic": true,
   "finalized": false
 }

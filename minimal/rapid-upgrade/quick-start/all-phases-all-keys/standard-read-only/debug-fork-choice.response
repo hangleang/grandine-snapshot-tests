@@ -1,6 +1,6 @@
 HTTP/1.0 200 OK
 content-type: application/json
-content-length: 8862
+content-length: 11678
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
@@ -245,13 +245,93 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
     },
     {
       "slot": "64",
-      "block_root": "0x4b9d2b292dcdc57acaf384408fae3f488da6b54ccecb3de4764a625e520b1113",
+      "block_root": "0x1155c0d1798547966f84be0b090b2ed17710c1dc1befc8e04a8430af560633b1",
       "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
       "justified_epoch": "6",
       "finalized_epoch": "5",
       "weight": "0",
       "validity": "optimistic",
       "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000040"
+    },
+    {
+      "slot": "65",
+      "block_root": "0x48033348a4595501030017d3f41de075e9e1dd2db1c9aa0c640413636f6176d6",
+      "parent_root": "0x1155c0d1798547966f84be0b090b2ed17710c1dc1befc8e04a8430af560633b1",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000041"
+    },
+    {
+      "slot": "66",
+      "block_root": "0x9bf66feead43861ec5b11e6de8497dfa22cde980fcdf8f5aa178ee3b283073f2",
+      "parent_root": "0x48033348a4595501030017d3f41de075e9e1dd2db1c9aa0c640413636f6176d6",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000042"
+    },
+    {
+      "slot": "67",
+      "block_root": "0x4a68f352cdd5294c0c1a36605e3ef057c33041fb56a5642a669c993321d4fe2a",
+      "parent_root": "0x9bf66feead43861ec5b11e6de8497dfa22cde980fcdf8f5aa178ee3b283073f2",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000043"
+    },
+    {
+      "slot": "68",
+      "block_root": "0x46e356387a6e7c8c2c1c3a04a3eece8b0198a7c69bb930479a343cd7406fe149",
+      "parent_root": "0x4a68f352cdd5294c0c1a36605e3ef057c33041fb56a5642a669c993321d4fe2a",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000044"
+    },
+    {
+      "slot": "69",
+      "block_root": "0xb8e45748c22d3cdb433e606aeb019b0118618674107703c730e84e25a4a92346",
+      "parent_root": "0x46e356387a6e7c8c2c1c3a04a3eece8b0198a7c69bb930479a343cd7406fe149",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000045"
+    },
+    {
+      "slot": "70",
+      "block_root": "0x3c558b45c6ab1a5325082356e84b098b36cf23d8c282368ca4d4a2a891e1b5bf",
+      "parent_root": "0xb8e45748c22d3cdb433e606aeb019b0118618674107703c730e84e25a4a92346",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000046"
+    },
+    {
+      "slot": "71",
+      "block_root": "0xa0433c428e31e7d264adf1f1ef523024a03e0e9167145ceb2120f57b67e59e2f",
+      "parent_root": "0x3c558b45c6ab1a5325082356e84b098b36cf23d8c282368ca4d4a2a891e1b5bf",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000047"
+    },
+    {
+      "slot": "72",
+      "block_root": "0xff3bcd14fe1a5d393a5c6cf5db8087c66598ea475cd553b7f41103da4e02e037",
+      "parent_root": "0xa0433c428e31e7d264adf1f1ef523024a03e0e9167145ceb2120f57b67e59e2f",
+      "justified_epoch": "6",
+      "finalized_epoch": "5",
+      "weight": "0",
+      "validity": "optimistic",
+      "execution_block_hash": "0x0000000000000000000000000000000000000000000000000000000000000048"
     }
   ]
 }

@@ -1,21 +1,21 @@
 HTTP/1.0 200 OK
 content-type: application/json
-content-length: 661
+content-length: 660
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
   "data": {
-    "root": "0x4b9d2b292dcdc57acaf384408fae3f488da6b54ccecb3de4764a625e520b1113",
+    "root": "0xff3bcd14fe1a5d393a5c6cf5db8087c66598ea475cd553b7f41103da4e02e037",
     "canonical": true,
     "header": {
       "message": {
-        "slot": "64",
-        "proposer_index": "54",
-        "parent_root": "0x896edb5bcf2e555deefbfff593d807039cbf95b258ea706a40bed51338ae95a7",
-        "state_root": "0x89b81b0b3a5bfda05bc91a1793f83dd16351986d516ce25faf7c663f5f241068",
-        "body_root": "0xe3371686b43e964a1e2064b2957d51f2d1a92688d7ab42d6c049fbf9bbfcdffa"
+        "slot": "72",
+        "proposer_index": "6",
+        "parent_root": "0xa0433c428e31e7d264adf1f1ef523024a03e0e9167145ceb2120f57b67e59e2f",
+        "state_root": "0x3b720bee1c2d4e0d96dcfe46166d5625c9a5fc793c68b791b05f0e60f8f15278",
+        "body_root": "0x10606ee9e27e8a098596a54e504da0942cb32ebcc58f45d22bea9beaf45a80b0"
       },
-      "signature": "0xb97e3f609856862b2842cc3941efcc05bc4a3c6f9f60c5fdb8d0439a3397470622d500404c24e15b4dc1dfe981846900058b9101d4504a6d77ac60055558fcc2d87b3ec07571325c7f1e49da6e76fc64eab963505bf8cb8d8d676091ff9ef72b"
+      "signature": "0xab1167f06fd90bbc9b6bdf26f4ee7fc0e0380aea0c2509d6f61e97e9e98023b5f23193d6f3b3f6f29d7c578957deeee6180ce3f3ffafbeaf4767803f3b1375f2db2de0da38c000d14cbdf2c5c09c4509c7a7a8aa84c210b7f428a006cb0a9870"
     }
   },
   "execution_optimistic": true,
