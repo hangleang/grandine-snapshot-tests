@@ -1,6 +1,6 @@
 HTTP/1.0 200 OK
 content-type: application/json
-content-length: 8498
+content-length: 8399
 date: Thu, 01 Jan 1970 00:00:00 GMT
 
 {
@@ -94,8 +94,6 @@ date: Thu, 01 Jan 1970 00:00:00 GMT
     "MAX_ATTESTER_SLASHING_SIGNATURES_PER_BLOCK": "64",
     "MAX_ORBIT_ATTESTATION_SIGNATURES_PER_BLOCK": "16",
     "MAX_ATTESTER_SLASHINGS_IZAR": "32",
-    "MAX_VOLUNTARY_EXIT_REQUESTS_PER_PAYLOAD": "16",
-    "MAX_SET_SWEEP_THRESHOLD_REQUESTS_PER_PAYLOAD": "16",
     "CONFIG_NAME": "rapid-upgrade-minimal",
     "PRESET_BASE": "minimal",
     "GENESIS_DELAY": "300",
